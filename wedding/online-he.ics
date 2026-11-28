@@ -8,10 +8,10 @@ DTSTAMP:20261128T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Chana & Alex's Wedding · Online
-LOCATION:Online · stream link coming before the wedding
+LOCATION:Online · live on shefelchana.github.io/wedding
 DESCRIPTION:החתונה של חנה ואלכס\, אונליין! נשדר 
- את החופה בשידור חי. קישור ושעה נשלח קרוב 
- לחתונה.\nhttps://shefelchana.github.io/wedding/he/
+ את החופה בשידור חי באתר. את השעה נשלח קרו
+ ב לחתונה.\nhttps://shefelchana.github.io/wedding/he/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Chana & Alex's wedding stream is tomorrow!

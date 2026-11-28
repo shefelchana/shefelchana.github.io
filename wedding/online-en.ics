@@ -8,9 +8,9 @@ DTSTAMP:20261128T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Chana & Alex's Wedding · Online
-LOCATION:Online · stream link coming before the wedding
-DESCRIPTION:Chana & Alex's wedding\, online! We'll stream the chuppah live.
-  The stream link and time will come closer to the day.\nhttps://shefelchan
+LOCATION:Online · live on shefelchana.github.io/wedding
+DESCRIPTION:Chana & Alex's wedding\, online! We'll stream the chuppah live 
+ on the website. We'll send the time closer to the day.\nhttps://shefelchan
  a.github.io/wedding/en/
 BEGIN:VALARM
 ACTION:DISPLAY
