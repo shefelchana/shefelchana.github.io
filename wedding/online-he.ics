@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Chana and Alex//Wedding//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:online-2027-01-28-chana-alex@shefelchana.github.io
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Chana & Alex's Wedding · Online
+LOCATION:Online · stream link coming before the wedding
+DESCRIPTION:החתונה של חנה ואלכס\, אונליין! נשדר 
+ את החופה בשידור חי. קישור ושעה נשלח קרוב 
+ לחתונה.\nhttps://shefelchana.github.io/wedding/he/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chana & Alex's wedding stream is tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
