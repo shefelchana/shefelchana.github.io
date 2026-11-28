@@ -723,6 +723,9 @@ html[dir=rtl] .env-langs{left:auto;right:16px}
 .fr-cal{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .fr-cal .chip{font-size:13px!important;padding:6px 11px!important}
 .on-cal{margin:16px 0 8px;font-size:15px;color:var(--muted)}
+.cal-l{display:block;width:100%;font-size:13px;color:var(--muted)}
+.cal-l2{margin:14px 0 6px;font-size:14px;color:var(--muted)}
+@media (max-width:420px){nav a[href^="#"]{padding:10px 7px!important;font-size:13px!important}}
 /* v10: guest cloud */
 .who-n{text-align:center;font:500 18px/1.3 var(--body);margin:6px 0 0!important}
 .who-n b{font:500 30px/1 var(--body);color:var(--olive)}
@@ -957,7 +960,7 @@ html:not([lang=he]) .env-to{font-size:1.5rem!important}
 <div class="page">
 
 <nav class="tabs" aria-label="Sections"><div>
-  <a href="#rsvp">Guest form</a><a href="#date">Date</a><a href="#how">Chuppah</a><a class="only-off" href="#wear">Dress code</a>
+  <a href="#rsvp">Guest form</a><a href="#date">Date</a><a href="#how">Chuppah</a><a class="only-off" href="#wear">Attire</a>
 </div><span class="langs"><a href="../index.html" hreflang="ru" lang="ru">RU</a><a href="../en/index.html" hreflang="en" lang="en" aria-current=page>EN</a><a href="../he/index.html" hreflang="he" lang="he">עב</a></span></nav>
 
 <header class="hero">
@@ -983,13 +986,13 @@ html:not([lang=he]) .env-to{font-size:1.5rem!important}
 
 
 <section id="rsvp"><div class="pad">
-  <h2>Guest form</h2>
+  <h2>RSVP</h2>
   <div class="seg" role="group" aria-label="How will you join us?"><button type="button" class="sbtn mseg" data-mode="offline" aria-pressed="true">I'll come</button><button type="button" class="sbtn mseg" data-mode="online" aria-pressed="false">Watch online</button></div>
   <div class="only-off rs-panel">
     <div class="ovl ovl-btn"><picture class="secpic"><source srcset="../img/g_rsvp.webp" type="image/webp"><img src="../img/g_rsvp.jpg" width="700" height="700" loading="lazy" alt="Illustration: friends walking through the garden to the chuppah with a gift and flowers"></picture>
     <p class="rsvp-go"><a class="btn big" href="https://docs.google.com/forms/d/107KyGvoXxGaByihdr8x47R8hNl4AKhRPvbF8EnVAkHA/viewform" target="_blank" rel="noopener">Fill in the form</a></p></div>
     <p class="lead2">Please reply as soon as you can: we order food and wine based on your answers. This invitation is personal. If you're bringing a +1, mark it in the form.</p>
-    <div class="fri"><picture><source srcset="../img/g_brunch.webp" type="image/webp"><img src="../img/g_brunch.jpg" width="700" height="700" loading="lazy" alt=""></picture><div><b>Friday, 29 January</b><p>The next day we'd love to hang out casually: morning coffee or a bar in Tel Aviv. If you'd like to join, mark it in the form.</p><div class="fr-cal"><a class="chip" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Friday+with+Chana+%26+Alex&amp;dates=20270129%2F20270130&amp;details=The+day+after+the+wedding%3A+morning+coffee+or+a+bar+in+Tel+Aviv.+Time+and+place+coming+in+January.%0Ahttps%3A%2F%2Fshefelchana.github.io%2Fwedding%2Fen%2F&amp;location=Tel+Aviv+%C2%B7+details+coming+in+January" target="_blank" rel="noopener">Google Calendar</a><a class="chip" href="../friday-en.ics" download>Apple and others</a></div></div></div>
+    <div class="fri"><picture><source srcset="../img/g_brunch.webp" type="image/webp"><img src="../img/g_brunch.jpg" width="700" height="700" loading="lazy" alt=""></picture><div><b>Friday, 29 January</b><p>The next day we'd love to hang out casually: morning coffee or a bar in Tel Aviv. If you'd like to join, mark it in the form.</p><div class="fr-cal"><span class="cal-l">Add Friday to your calendar:</span><a class="chip" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Friday+with+Chana+%26+Alex&amp;dates=20270129%2F20270130&amp;details=The+day+after+the+wedding%3A+morning+coffee+or+a+bar+in+Tel+Aviv.+Time+and+place+coming+in+January.%0Ahttps%3A%2F%2Fshefelchana.github.io%2Fwedding%2Fen%2F&amp;location=Tel+Aviv+%C2%B7+details+coming+in+January" target="_blank" rel="noopener">Google Calendar</a><a class="chip" href="../friday-en.ics" download>Apple and others</a></div></div></div>
   </div>
   <div class="only-on rs-panel">
     <div class="ovl ovl-btn"><picture class="secpic"><source srcset="../img/g_online.webp" type="image/webp"><img src="../img/g_online.jpg" width="700" height="700" loading="lazy" alt="Illustration: friends in scarves waving at a laptop showing the stream"></picture>
@@ -1005,10 +1008,10 @@ html:not([lang=he]) .env-to{font-size:1.5rem!important}
 <section id="date"><div class="pad">
   <h2>Save the date</h2>
   <p class="days" id="count" data-forms="{&quot;one&quot;:&quot;day&quot;,&quot;other&quot;:&quot;days&quot;}" data-done="We&#x27;re married!" data-today="Today&#x27;s the day!"> <b>–</b> <span></span> to go</p>
-  <div class="calbtns only-off">
+  <p class="cal-l2 only-off">Add the wedding to your calendar:</p><div class="calbtns only-off">
     <a class="chip" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Chana+%26+Alex%27s+Wedding&amp;dates=20270128%2F20270129&amp;details=Chana+%26+Alex+are+getting+married%21+%0A%0AThursday%2C+28+January+2027%0AIsrael+%E2%80%94+we%27ll+send+the+exact+time+and+venue+in+early+January.%0A%0AJewish+ceremony+%28chuppah%29+in+Hebrew%3B+most+of+the+evening+is+in+Russian%2C+and+nobody+will+be+left+out.%0ADress+code%3A+festive+but+relaxed.+Olive%2C+sage+and+earthy+tones+are+welcome.%0ADay+2%3A+casual+party+on+Friday%2C+29+January.%0A%0APlease+RSVP+and+find+all+the+details+here%3A%0A%3Ca+href%3D%22https%3A%2F%2Fshefelchana.github.io%2Fwedding%2Fen%2F%22%3Ehttps%3A%2F%2Fshefelchana.github.io%2Fwedding%2Fen%2F%3C%2Fa%3E&amp;location=Israel+%C2%B7+exact+venue+coming+in+January" target="_blank" rel="noopener">Google Calendar</a>
     <a class="chip" href="../wedding-en.ics" download>Apple and others</a></div>
-  <div class="calbtns only-on"><a class="chip" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Chana+%26+Alex%27s+Wedding+%C2%B7+Online&amp;dates=20270128%2F20270129&amp;details=Chana+%26+Alex%27s+wedding%2C+online%21+We%27ll+stream+the+chuppah+live+on+the+website.+We%27ll+send+the+time+closer+to+the+day.%0Ahttps%3A%2F%2Fshefelchana.github.io%2Fwedding%2Fen%2F&amp;location=Online+%C2%B7+live+on+shefelchana.github.io%2Fwedding" target="_blank" rel="noopener">Google Calendar</a><a class="chip" href="../online-en.ics" download>Apple and others</a></div>
+  <p class="cal-l2 only-on">Add the online wedding to your calendar:</p><div class="calbtns only-on"><a class="chip" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Chana+%26+Alex%27s+Wedding+%C2%B7+Online&amp;dates=20270128%2F20270129&amp;details=Chana+%26+Alex%27s+wedding%2C+online%21+We%27ll+stream+the+chuppah+live+on+the+website.+We%27ll+send+the+time+closer+to+the+day.%0Ahttps%3A%2F%2Fshefelchana.github.io%2Fwedding%2Fen%2F&amp;location=Online+%C2%B7+live+on+shefelchana.github.io%2Fwedding" target="_blank" rel="noopener">Google Calendar</a><a class="chip" href="../online-en.ics" download>Apple and others</a></div>
   <ul class="infos"><li><picture class="dicon"><source srcset="../img/i_pin.webp" type="image/webp"><img src="../img/i_pin.jpg" width="220" height="220" loading="lazy" alt=""></picture>We'll send the time and address in early January.</li><li><picture class="dicon"><source srcset="../img/i_bus.webp" type="image/webp"><img src="../img/i_bus.jpg" width="220" height="220" loading="lazy" alt=""></picture>No car? We'll help you get there. Just message us.</li></ul>
 </div></section>
 
