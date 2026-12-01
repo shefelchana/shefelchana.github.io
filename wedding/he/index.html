@@ -1365,7 +1365,12 @@ html:not([lang=he]) .env-to{font-size:1.5rem!important}
   function emo(x){ try { return /\p{Extended_Pictographic}|\p{Regional_Indicator}/u.test(x || "") ? x : ""; } catch (e) { return ""; } }
   fetch(box.getAttribute("data-src"), { cache: "no-store" }).then(function(r){ return r.text(); }).then(function(t){
     var all = parse(t).slice(1);
-    var rows = all.filter(function(r){ return r[0] && r[0].trim(); });
+    var FIX = {"Sitkina":"Ekaterina","Buzlaeva":"Polina","ויטלי":"Vitaly","Василина":"Vasilina"}, seen = {};
+    var rows = all.filter(function(r){
+      if (!r[0] || !r[0].trim()) return false;
+      r[0] = FIX[r[0].trim()] || r[0].trim();
+      var k = r[0].toLowerCase() + "|" + r[3]; if (seen[k]) return false; seen[k] = 1; return true;
+    });
     if (!rows.length) { var p = document.createElement("p"); p.className = "wall-empty"; p.textContent = box.getAttribute("data-empty"); box.appendChild(p); return; }
     var off = rows.filter(function(r){ return r[3] !== "online"; }).length, on = rows.length - off, fl = {};
     rows.forEach(function(r, i){
