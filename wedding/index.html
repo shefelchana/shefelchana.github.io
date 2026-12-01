@@ -1369,7 +1369,7 @@ html:not([lang=he]) .env-to{font-size:1.5rem!important}
     var rows = all.filter(function(r){
       if (!r[0] || !r[0].trim()) return false;
       r[0] = FIX[r[0].trim()] || r[0].trim();
-      var k = r[0].toLowerCase() + "|" + r[3]; if (seen[k]) return false; seen[k] = 1; return true;
+      var k = (r[4] || r[0]).toLowerCase() + "|" + r[3]; if (seen[k]) return false; seen[k] = 1; return true;
     });
     if (!rows.length) { var p = document.createElement("p"); p.className = "wall-empty"; p.textContent = box.getAttribute("data-empty"); box.appendChild(p); return; }
     var off = rows.filter(function(r){ return r[3] !== "online"; }).length, on = rows.length - off, fl = {};
