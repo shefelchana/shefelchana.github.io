@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:online-2027-01-28-chana-alex@shefelchana.github.io
 DTSTAMP:20261128T000000Z
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270129
+DTSTART:20270128T190000Z
+DTEND:20270128T200000Z
 SUMMARY:Chana & Alex's Wedding · Online
 LOCATION:Online · live on shefelchana.github.io/wedding
 DESCRIPTION:החתונה של חנה ואלכס\, אונליין! נשדר 
- את החופה בשידור חי באתר. את השעה נשלח קרו
- ב לחתונה.\nhttps://shefelchana.github.io/wedding/he/
+ את החופה בשידור חי באתר. החופה בערך ב-21:00 
+ לפי שעון ישראל.\nhttps://shefelchana.github.io/wedding/he/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Chana & Alex's wedding stream is tomorrow!
